@@ -1,0 +1,67 @@
+.happy-container {
+  padding: 20px;
+  background: #f4f4f4;
+  height: 100vh;
+}
+
+.logo {
+  color: navy;
+}
+
+.logo span {
+  color: maroon;
+}
+
+.form-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 6px;
+}
+
+.promo-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.promo-table th,
+.promo-table td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.new {
+  background: purple;
+}
+
+.save {
+  background: green;
+}
+
+.delete {
+  background: red;
+}
+
+.exit {
+  background: gray;
+}

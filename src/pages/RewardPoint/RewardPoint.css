@@ -1,0 +1,106 @@
+.desktop {
+  height: 100vh;
+  background: #cfcfcf;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Tahoma, sans-serif;
+}
+
+.form-window {
+  width: 620px;
+  background: #f5f5f5;
+  border: 1px solid #888;
+  padding: 15px;
+}
+
+/* Logo */
+.logo {
+  margin-bottom: 10px;
+}
+
+.smart {
+  font-size: 28px;
+  letter-spacing: 6px;
+  color: #2f3b79;
+}
+
+.cafe {
+  font-size: 26px;
+  color: #b04a56;
+}
+
+/* Layout */
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.left-side,
+.right-side {
+  width: 48%;
+}
+
+.field {
+  margin-bottom: 6px;
+}
+
+.field label {
+  display: inline-block;
+  width: 110px;
+  font-size: 12px;
+}
+
+.field input {
+  width: 130px;
+  padding: 3px;
+  border: 1px solid #999;
+  font-size: 12px;
+  background: white;
+}
+
+/* Table */
+.reward-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  margin-top: 8px;
+  background: white;
+}
+
+.reward-table th,
+.reward-table td {
+  border: 1px solid #999;
+  padding: 4px;
+  text-align: center;
+}
+
+.reward-table th {
+  background: #e6e6e6;
+}
+
+.selected {
+  background: #1e6bd6;
+  color: white;
+}
+
+/* Buttons */
+.button-area {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.button-area button {
+  padding: 5px 25px;
+  margin: 0 8px;
+  border: 1px solid #666;
+  background: linear-gradient(#f9d6e0, #c06c89);
+  color: black;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.button-area button:hover {
+  opacity: 0.9;
+}
